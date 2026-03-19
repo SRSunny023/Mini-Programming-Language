@@ -1,0 +1,54 @@
+PRINT - WELCOME TO MY MINI PROGRAMMING LANGUAGE - NEWLINE
+
+
+
+SET x INT
+SET y INT
+SET res INT
+
+SET z 2 INT
+SET w 3 INT
+SET i 1 INT
+
+SET a FLOAT
+SET b FLOAT
+SET c FLOAT
+SET d FLOAT
+
+INPUT x Enter Number-x:
+INPUT y Enter Number-y:
+INPUT a Enter Number-a:
+INPUT b Enter Number-b:
+INPUT c
+
+
+IF z = 2 AND w = 3
+
+	WHILE i != 5
+
+		ADD x y INTO res
+
+		PRINT res NEWLINE
+
+		INCREASE i BY 1
+
+	ENDWHILE
+
+ELSE
+
+	MUL x y INTO res
+
+	PRINT res NEWLINE
+
+ENDIF
+
+
+DIV a b INTO c
+ADD a b c INTO d
+
+PRINT - Division: - c NEWLINE
+PRINT - Addition 3 Numbers - d NEWLINE
+
+
+
+PRINT - PROGRAM EXITED -

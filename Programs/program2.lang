@@ -1,0 +1,59 @@
+PRINT - WELCOME TO CALCULATOR - NEWLINE
+
+SET choice INT
+
+SET a DOUBLE
+
+SET b DOUBLE
+
+SET res DOUBLE
+
+INPUT choice Enter Your Choice (1. Add, 2. Sub, 3. Div, 4. Mul):
+
+IF choice = 1
+
+    INPUT a Enter Number-a:
+
+    INPUT b Enter Number-b:
+
+    ADD a b INTO res
+
+ENDIF
+
+IF choice = 2
+
+    INPUT a Enter Number-a:
+
+    INPUT b Enter Number-b:
+
+    SUB a b INTO res
+
+ENDIF
+
+IF choice = 3
+
+    INPUT a Enter Number-a:
+
+    INPUT b Enter Number-b:
+
+    DIV a b INTO res
+
+ENDIF
+
+IF choice = 4
+
+    INPUT a Enter Number-a:
+
+    INPUT b Enter Number-b:
+
+    MUL a b INTO res
+
+ENDIF
+
+IF choice < 1 OR choice > 4
+
+    PRINT - INVALID INPUT (Please Choose Between 1 to 4) - NEWLINE
+
+ENDIF
+
+PRINT res NEWLINE
