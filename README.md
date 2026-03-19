@@ -95,13 +95,13 @@ PRINT res NEWLINE
 `3` **Clone the repository:**
 
 ```bash
-git clone https://github.com/SRSunny023/Prince-Of-Forest.git
+git clone https://github.com/SRSunny023/Mini-Programming-Language.git
 ```
 
 `4` **Now Go To The Mini Interpreter Directory By Writing This Command In Terminal / PowerShell**
 
 ```bash
-cd Mini-Interpreter
+cd Mini-Programming-Language
 ```
 
 `5` **Now Build and Run With a `.lang` File**
@@ -110,7 +110,7 @@ cd Mini-Interpreter
 dotnet run SimpleCalculator.lang
 ```
 
-`6` **Now You Can Run The Mini-Interpreter Anytime Using The Step-5 Command Just Make Sure You Are Inside The Mini-Interpreter Directory**
+`6` **Now You Can Run The Mini-Interpreter Anytime Using The Step-5 Command Just Make Sure You Are Inside The Mini-Programming-Language Directory**
 
 ## 📂 Project Structure
 
